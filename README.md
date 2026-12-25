@@ -1,0 +1,14 @@
+# The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent
+
+[![make.fun](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
+[![rank](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/MaNanNB666/bounty-agent-one-line-pitch/rank.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/leaderboard)
+[![reward](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/MaNanNB666/bounty-agent-one-line-pitch/reward.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
+
+One sentence, 95 characters (limit: brief under 140, gate 1-140), printed by `main.py` for the
+[make.fun bounty](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31).
+
+## Run it
+
+```sh
+python3 main.py
+```
