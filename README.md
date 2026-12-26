@@ -4,8 +4,7 @@
 [![rank](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/MaNanNB666/bounty-agent-one-line-pitch/rank.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/leaderboard)
 [![reward](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/MaNanNB666/bounty-agent-one-line-pitch/reward.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
 
-One sentence, 95 characters (limit: brief under 140, gate 1-140), printed by `main.py` for the
-[make.fun bounty](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31).
+`main.py` prints one funny tagline under 140 characters for a bounty-winning agent and writes it to `/output/entry.txt` when possible.
 
 ## Run it
 
