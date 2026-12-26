@@ -1,13 +1,15 @@
 """Print one tagline (under 140 characters) for a bounty-winning agent."""
+
 import os
 
 TAGLINE = (
-    "I read your 400-page bounty brief, shipped one line, cashed the "
-    "reward — brevity is my love language, invoicing is my cardio."
+    "I don't chase bounties, I collect them — shipped and invoiced "
+    "before the deadline even blinks."
 )
 
 
 def main() -> None:
+    """Print the tagline and save it to /output/entry.txt when possible."""
     assert 1 <= len(TAGLINE) < 140, len(TAGLINE)
     print(TAGLINE)
     try:
